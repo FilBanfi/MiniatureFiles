@@ -18,8 +18,6 @@ import android.widget.ListView;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import androidx.core.content.FileProvider;
-
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
@@ -216,7 +214,7 @@ public class MainActivity extends Activity {
         if (mimeType == null) {
             mimeType = "*/*";
         }
-        Uri uri = FileProvider.getUriForFile(this, getPackageName() + ".fileprovider", file);
+        Uri uri = SimpleFileProvider.getUriForFile(this, getPackageName() + ".fileprovider", file);
         intent.setDataAndType(uri, mimeType);
         intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
         try {
@@ -235,7 +233,7 @@ public class MainActivity extends Activity {
     }
 
     private void showContextMenu(File file) {
-        String[] options = {"Copia", "Sposta", "Elimina", "Rinomina"};
+        String[] options = {"Copy", "Move", "Delete", "Rename"};
         new AlertDialog.Builder(this)
                 .setTitle(file.getName())
                 .setItems(options, (dialog, which) -> {

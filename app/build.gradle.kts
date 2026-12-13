@@ -8,10 +8,10 @@ android {
 
     defaultConfig {
         applicationId = "com.miniature.files"
-        minSdk = 34
+        minSdk = 1
         targetSdk = 36
-        versionCode = 202612132
-        versionName = "BETA 13 Dec 2026 iteration B"
+        versionCode = 202612133
+        versionName = "BETA 13 Dec 2026 iteration C"
     }
 
     buildTypes {
@@ -26,7 +26,7 @@ android {
 }
 
 dependencies {
-    implementation(libs.appcompat)
+    // Zero dependencies. Pure Android framework APIs (android.*) only.
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
