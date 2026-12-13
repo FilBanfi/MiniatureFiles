@@ -1,0 +1,40 @@
+# Built application files / Android artifacts
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Gradle & Build outputs
+.gradle/
+build/
+/*/build/
+bin/
+gradle/configuration-cache/
+
+# Android Studio & IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local configuration & secrets
+local.properties
+*.jks
+*.keystore
+
+# Android Studio Profiler / Captures / NDK
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS / System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.log
