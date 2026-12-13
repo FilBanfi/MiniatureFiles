@@ -26,7 +26,7 @@ android {
 }
 
 dependencies {
-    // Zero dependencies. Pure Android framework APIs (android.*) only.
+    implementation(libs.appcompat)
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
