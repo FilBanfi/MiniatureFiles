@@ -10,8 +10,8 @@ android {
         applicationId = "com.miniature.files"
         minSdk = 34
         targetSdk = 36
-        versionCode = 20261213
-        versionName = "BETA 13 Dec 2026 iteration A"
+        versionCode = 202612132
+        versionName = "BETA 13 Dec 2026 iteration B"
     }
 
     buildTypes {
